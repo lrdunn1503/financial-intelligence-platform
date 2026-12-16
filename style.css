@@ -117,3 +117,56 @@ footer {
         align-items: flex-start;
     }
 }
+
+#watchlist-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#stock-input {
+    flex: 1;
+    min-width: 120px;
+    padding: 12px;
+    background: #182335;
+    border: 1px solid #354155;
+    border-radius: 6px;
+    color: white;
+    text-transform: uppercase;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#stock-list {
+    list-style: none;
+}
+
+#stock-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #293548;
+}
+
+#stock-list button {
+    background: transparent;
+    color: #f87171;
+}
+
+#watchlist-message {
+    color: #fbbf24;
+    font-size: 14px;
+}

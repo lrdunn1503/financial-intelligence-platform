@@ -46,15 +46,26 @@
             <p>Financial news will appear here.</p>
         </section>
 
-        <section id="watchlist">
-            <h2>Your Watchlist</h2>
-            <p>Track your favorite stocks.</p>
-        </section>
-    </main>
+       
+<section id="watchlist">
+    <h2>Your Watchlist</h2>
+    <p>Track your favorite stocks.</p>
 
-    <footer>
-        <p>Market Intelligence | Portfolio Project</p>
-    </footer>
+    <form id="watchlist-form">
+        <input
+            type="text"
+            id="stock-input"
+            placeholder="Enter ticker symbol"
+            maxlength="10"
+            required
+        >
+        <button type="submit">Add Stock</button>
+    </form>
 
+    <p id="watchlist-message" aria-live="polite"></p>
+
+    <ul id="stock-list"></ul>
+</section>
+<script src="script.js"></script>
 </body>
 </html>
