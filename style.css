@@ -149,6 +149,13 @@ button:hover {
     background: #1d4ed8;
 }
 
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
 #stock-list {
     list-style: none;
 }
@@ -157,8 +164,52 @@ button:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 16px;
     padding: 12px 0;
     border-bottom: 1px solid #293548;
+}
+
+.stock-details {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.stock-symbol {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.stock-price {
+    color: #e2e8f0;
+}
+
+.stock-change.positive,
+.market-change.positive {
+    color: #4ade80;
+}
+
+.stock-change.negative,
+.market-change.negative {
+    color: #f87171;
+}
+
+.stock-change.neutral,
+.market-change.neutral {
+    color: #94a3b8;
+}
+
+.stock-timestamp,
+.market-timestamp,
+.proxy-label,
+.data-status {
+    font-size: 13px;
+}
+
+.market-price {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
 }
 
 #stock-list button {

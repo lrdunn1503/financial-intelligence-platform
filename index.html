@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-api-base="">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,21 +22,31 @@
         <section id="markets">
             <h2>Market Overview</h2>
             <p>Track the latest financial market movements.</p>
+            <p class="data-status" id="market-status">Loading market data...</p>
 
             <div class="market-grid">
                 <article class="market-card">
                     <h3>S&P 500</h3>
-                    <p>Data pending</p>
+                    <p class="proxy-label">ETF proxy: SPY</p>
+                    <p class="market-price" id="sp500-price">Loading...</p>
+                    <p class="market-change" id="sp500-change"></p>
+                    <p class="market-timestamp" id="sp500-timestamp"></p>
                 </article>
 
                 <article class="market-card">
                     <h3>NASDAQ</h3>
-                    <p>Data pending</p>
+                    <p class="proxy-label">Nasdaq-100 ETF proxy: QQQ</p>
+                    <p class="market-price" id="nasdaq-price">Loading...</p>
+                    <p class="market-change" id="nasdaq-change"></p>
+                    <p class="market-timestamp" id="nasdaq-timestamp"></p>
                 </article>
 
                 <article class="market-card">
                     <h3>Dow Jones</h3>
-                    <p>Data pending</p>
+                    <p class="proxy-label">Dow Jones ETF proxy: DIA</p>
+                    <p class="market-price" id="dow-price">Loading...</p>
+                    <p class="market-change" id="dow-change"></p>
+                    <p class="market-timestamp" id="dow-timestamp"></p>
                 </article>
             </div>
         </section>
@@ -46,26 +56,32 @@
             <p>Financial news will appear here.</p>
         </section>
 
-       
-<section id="watchlist">
-    <h2>Your Watchlist</h2>
-    <p>Track your favorite stocks.</p>
+        <section id="watchlist">
+            <h2>Your Watchlist</h2>
+            <p>Track your favorite stocks.</p>
 
-    <form id="watchlist-form">
-        <input
-            type="text"
-            id="stock-input"
-            placeholder="Enter ticker symbol"
-            maxlength="10"
-            required
-        >
-        <button type="submit">Add Stock</button>
-    </form>
+            <form id="watchlist-form">
+                <input
+                    type="text"
+                    id="stock-input"
+                    placeholder="Enter ticker symbol"
+                    maxlength="10"
+                    required
+                >
+                <button type="submit">Add Stock</button>
+                <button type="button" id="refresh-watchlist">Refresh Prices</button>
+            </form>
 
-    <p id="watchlist-message" aria-live="polite"></p>
+            <p id="watchlist-message" aria-live="polite"></p>
+            <p class="data-status" id="watchlist-status">Add a stock to load market prices.</p>
+            <ul id="stock-list"></ul>
+        </section>
+    </main>
 
-    <ul id="stock-list"></ul>
-</section>
-<script src="script.js"></script>
+    <footer>
+        <p>Finnhub market data. ETF proxies are used for broad market overview cards.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
